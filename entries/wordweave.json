@@ -4,7 +4,7 @@
     "id": "wordweave",
     "title": "Wordweave",
     "description": "Intercept scrambled signals in a sci-fi word puzzle. Connect letters on the wheel to recover hidden words and find bonus transmissions.",
-    "version": "0.1.23",
+    "version": "0.1.24",
     "category": "Puzzle",
     "tags": [
       "Keyboard",
@@ -15,7 +15,7 @@
     "entry": "index.html",
     "source": {
       "repository": "https://github.com/pmackey2/wordweave.git",
-      "ref": "51aef3ba189bbc8782bce50e9bba16c80b7c43a0"
+      "ref": "d36f5d6852737b2265f404671878515e64180aa1"
     },
     "build": {
       "profile": "static-copy",
@@ -147,6 +147,11 @@
         "version": "0.1.23",
         "sha256": "69cf88a7c53e42ab01f9af16a80915811c81463e9f3b05418e9b088b1e0166f5",
         "url": "https://api.github.com/repos/pmackey2/wordweave/releases/assets/807446136"
+      },
+      {
+        "version": "0.1.24",
+        "sha256": "0b900bafea24da2f4a60bd8d0df35cb1526a9c7d9840f3f0e49c8a87bc2b1760",
+        "url": "https://api.github.com/repos/pmackey2/wordweave/releases/assets/810979718"
       }
     ]
   },
