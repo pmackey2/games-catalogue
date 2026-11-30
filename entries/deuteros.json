@@ -1,0 +1,48 @@
+{
+  "game": {
+    "specVersion": 1,
+    "id": "deuteros",
+    "title": "Deuteros",
+    "description": "Rebuild Earth’s industry, research new technology and assemble a shuttle to build an orbital factory. A playable opening inspired by the Amiga strategy game.",
+    "version": "0.0.1",
+    "category": "Strategy",
+    "tags": [
+      "science fiction",
+      "resource management",
+      "space",
+      "single player"
+    ],
+    "entry": "index.html",
+    "source": {
+      "repository": "https://github.com/pmackey2/deuteros.git",
+      "ref": "20ab3f602d71aa73913e87f4f824687288777f92"
+    },
+    "build": {
+      "profile": "static-copy",
+      "files": [
+        "index.html",
+        "style.css",
+        "src",
+        "assets"
+      ]
+    },
+    "browserStoragePrefix": "deuteros-web.",
+    "controls": "Click or tap the console controls to manage facilities, research, production and shuttle assembly. Advance time to complete jobs. Progress saves in this browser.",
+    "artwork": {
+      "src": "assets/cover.jpg",
+      "alt": "Gouache painting of a collapsed city and distant refineries under a dark red sky."
+    },
+    "releases": [
+      {
+        "version": "0.0.1",
+        "sha256": "16a3b9b64b392f9598b8d80f884a80c23ee11fbea638aa7b09c6f9db9db9e6b8",
+        "url": "https://api.github.com/repos/pmackey2/deuteros/releases/assets/814117929"
+      }
+    ]
+  },
+  "cover": {
+    "path": "artwork/deuteros/93cb31335e3c221a56a361a1090518cd564d5ee9a55dabd1e94c769376b80530.jpg",
+    "sha256": "93cb31335e3c221a56a361a1090518cd564d5ee9a55dabd1e94c769376b80530",
+    "alt": "Gouache painting of a collapsed city and distant refineries under a dark red sky."
+  }
+}
