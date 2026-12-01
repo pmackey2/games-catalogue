@@ -4,7 +4,7 @@
     "id": "deuteros",
     "title": "Deuteros",
     "description": "Rebuild Earth’s industry, research new technology and assemble a shuttle to build an orbital factory. A playable opening inspired by the Amiga strategy game.",
-    "version": "0.0.14",
+    "version": "0.0.15",
     "category": "Strategy",
     "tags": [
       "science fiction",
@@ -15,7 +15,7 @@
     "entry": "index.html",
     "source": {
       "repository": "https://github.com/pmackey2/deuteros.git",
-      "ref": "633a7ae83f25903c72e20b22acfd0b16a3042e0d"
+      "ref": "ed40c0823e34820a81c58de448d7e805126f2c41"
     },
     "build": {
       "profile": "static-copy",
@@ -109,6 +109,11 @@
         "version": "0.0.14",
         "sha256": "22aea8543918f0429cf5f88c80f4c46ae82473da529b30c6ffbc1a4e5a65e06b",
         "url": "https://api.github.com/repos/pmackey2/deuteros/releases/assets/814983872"
+      },
+      {
+        "version": "0.0.15",
+        "sha256": "d05a3e58f22416212959a9077c1419db6ee6f24491fab12e90c9fe447f3557bc",
+        "url": "https://api.github.com/repos/pmackey2/deuteros/releases/assets/814998482"
       }
     ]
   },
