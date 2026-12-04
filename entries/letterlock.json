@@ -4,7 +4,7 @@
     "id": "letterlock",
     "title": "Letterlock",
     "description": "Guess a five-, six-, or seven-letter word in six tries. Use colour and symbols to track clues, and mark an unknown position with a space while planning a guess.",
-    "version": "0.1.28",
+    "version": "0.1.29",
     "category": "Puzzle",
     "tags": [
       "Keyboard",
@@ -15,7 +15,7 @@
     "entry": "index.html",
     "source": {
       "repository": "https://github.com/pmackey2/letterlock.git",
-      "ref": "c77d60e6eef47620ec60cc8a89d0cf0149e3c003"
+      "ref": "ca1e8ff66b780eb94114914e307976bfb1fa66ae"
     },
     "build": {
       "profile": "static-copy",
@@ -167,6 +167,11 @@
         "version": "0.1.28",
         "sha256": "9addaa86d22743f28a70cc6444c01b787b06e50158a20dcf4eff4db843259c45",
         "url": "https://api.github.com/repos/pmackey2/letterlock/releases/assets/810979202"
+      },
+      {
+        "version": "0.1.29",
+        "sha256": "babbdd5df1fe138235ffedde8cc521c0c2da323d6e9bef57a6396fb2e0b65919",
+        "url": "https://api.github.com/repos/pmackey2/letterlock/releases/assets/830388535"
       }
     ]
   },
