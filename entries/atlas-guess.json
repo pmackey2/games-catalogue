@@ -4,7 +4,7 @@
     "id": "atlas-guess",
     "title": "Atlas Guess",
     "description": "Explore countries, states, landmarks and New Zealand, or identify countries from their flags. Type names or pick answers, use map clues, or follow an untimed detective trail.",
-    "version": "1.2.3",
+    "version": "1.2.4",
     "category": "Geography",
     "tags": [
       "Keyboard",
@@ -15,7 +15,7 @@
     "entry": "index.html",
     "source": {
       "repository": "https://github.com/pmackey2/atlas-guess.git",
-      "ref": "2c582f64db237f94f735b919bad990fd458fee5b"
+      "ref": "ce49f9f477e2ebec9676ab375da6d8013adc93aa"
     },
     "build": {
       "profile": "static-copy",
@@ -73,6 +73,11 @@
         "version": "1.2.3",
         "sha256": "b264c6d0240221531a1780300943ec10e22834a7ab3dbf0b641be90d78698f01",
         "url": "https://api.github.com/repos/pmackey2/atlas-guess/releases/assets/799914110"
+      },
+      {
+        "version": "1.2.4",
+        "sha256": "a609113c2943f9e0faa3e0fefc3afb56a0e3420f7a5839a26b695a483aae64c1",
+        "url": "https://api.github.com/repos/pmackey2/atlas-guess/releases/assets/840137145"
       }
     ]
   },
