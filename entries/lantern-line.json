@@ -4,7 +4,7 @@
     "id": "lantern-line",
     "title": "Lantern Line",
     "description": "Build an ordered loadout and defend seven lanes through ten waves of enemies. Place and upgrade towers, manage your light, and keep the line intact.",
-    "version": "1.3.2",
+    "version": "1.3.3",
     "category": "Strategy",
     "tags": [
       "Keyboard",
@@ -15,7 +15,7 @@
     "entry": "index.html",
     "source": {
       "repository": "https://github.com/pmackey2/lantern-line-web.git",
-      "ref": "86aad7f78c80d86015b70ec8cb8ee2939a8bf630"
+      "ref": "18de8f39bdbc833fe63ff1bd28ecf4e4f9b2aa79"
     },
     "build": {
       "profile": "static-copy",
@@ -118,6 +118,11 @@
         "version": "1.3.2",
         "sha256": "e902e5f4e029e15ef1372706a2ae7c9606b4a701a447afcc18550b07509ee9db",
         "url": "https://api.github.com/repos/pmackey2/lantern-line-web/releases/assets/840109056"
+      },
+      {
+        "version": "1.3.3",
+        "sha256": "d2a39831d9f654eed287bf86cbc4294512ba5dc9f199dda4f64a2d2744fe2cee",
+        "url": "https://api.github.com/repos/pmackey2/lantern-line-web/releases/assets/840203731"
       }
     ]
   },
