@@ -3,8 +3,8 @@
     "specVersion": 1,
     "id": "lantern-line",
     "title": "Lantern Line",
-    "description": "Defend seven lanes against ten waves of enemies. Place and upgrade towers, manage your energy, and keep the lanterns burning in this tower-defence strategy game.",
-    "version": "1.2.0",
+    "description": "Build an ordered loadout and defend seven lanes through ten waves of enemies. Place and upgrade towers, manage your light, and keep the line intact.",
+    "version": "1.3.0",
     "category": "Strategy",
     "tags": [
       "Keyboard",
@@ -15,7 +15,7 @@
     "entry": "index.html",
     "source": {
       "repository": "https://github.com/pmackey2/lantern-line-web.git",
-      "ref": "91fece4b294ada62c825a6cf0b3da404adc5d3ff"
+      "ref": "5a5d206e860e7220b14d2c01b5314666041042e3"
     },
     "build": {
       "profile": "static-copy",
@@ -23,6 +23,8 @@
         "index.html",
         "style.css",
         "app.js",
+        "placement-drag.js",
+        "board-art.js",
         "desktop-balance.js",
         "watch-records.js",
         "engine.js",
@@ -31,7 +33,7 @@
       ]
     },
     "browserStoragePrefix": "lantern-line:",
-    "controls": "Select a card and hover to preview; click to place. On touch, tap a tile to preview and tap it again to confirm. Keys 1–9 select cards; arrows move the tile cursor; Enter places or inspects; Space pauses; G opens the field guide; hold Shift for 5× speed.",
+    "controls": "Choose and order up to ten units in the pre-match picker. Drag a card onto the grid or select it and click a tile to place it. Keys 1–9 and 0 select the loadout; L and B select Light Harvester and Light Bomb. Space pauses; G opens the field guide.",
     "artwork": {
       "src": "assets/cover.png",
       "alt": "Glowing lantern beacons and defensive towers guarding grassy lanes."
@@ -101,6 +103,11 @@
         "version": "1.2.0",
         "sha256": "208a707d4b6732a15425ec924c9c1bf0b0400df808e77a4f600d0d7410e1af57",
         "url": "https://api.github.com/repos/pmackey2/lantern-line-web/releases/assets/789030986"
+      },
+      {
+        "version": "1.3.0",
+        "sha256": "85fe71e81b9c5135ebe14ac6bb5abc8848f5743be7b0a5a4f62b97a37d2375ed",
+        "url": "https://api.github.com/repos/pmackey2/lantern-line-web/releases/assets/839717515"
       }
     ]
   },
