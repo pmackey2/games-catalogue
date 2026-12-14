@@ -2,9 +2,9 @@
   "game": {
     "specVersion": 1,
     "id": "cobalt-signal",
-    "version": "0.1.8",
+    "version": "0.1.9",
     "title": "Cobalt Signal",
-    "description": "An original Legacy of the Madurians pinball table. Light two raised ramps and the Archive, then hit Transmit. Tune the ball, flippers and spring plunger.",
+    "description": "An original Legacy of the Madurians pinball table. Light Bridge, Relay and Archive, then hit Transmit. Hit three stand-up targets to double your next ramp score.",
     "category": "Arcade",
     "tags": [
       "pinball",
@@ -14,7 +14,7 @@
     "entry": "index.html",
     "source": {
       "repository": "https://github.com/pmackey2/cobalt-signal.git",
-      "ref": "92b79cfb356ce378bc6ed5dba4bbf62832a0d58d"
+      "ref": "d0bb1ca234f3e8ca08140f4779c3e08f35a58c64"
     },
     "build": {
       "profile": "static-copy",
@@ -79,6 +79,11 @@
         "version": "0.1.8",
         "sha256": "8978964c67fe2b2ed4f165e53a583e70e6ee41f5d3c8acf1116a1919641a777a",
         "url": "https://api.github.com/repos/pmackey2/cobalt-signal/releases/assets/799935340"
+      },
+      {
+        "version": "0.1.9",
+        "url": "https://api.github.com/repos/pmackey2/cobalt-signal/releases/assets/877151700",
+        "sha256": "debbe4b7d13de0973025f3e17f8dbfa4327f777478b63a3ee64a7294eb52ef24"
       }
     ]
   },
