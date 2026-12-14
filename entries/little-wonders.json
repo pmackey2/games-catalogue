@@ -4,7 +4,7 @@
     "id": "little-wonders",
     "title": "Little Wonders",
     "description": "Guide a crowd of little wanderers home through six moonlit puzzles. Assign eight classic jobs, dig through soft earth and build bridges, with pause-and-plan controls and local rescue records.",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "category": "Puzzle",
     "tags": [
       "Keyboard",
@@ -15,7 +15,7 @@
     "entry": "index.html",
     "source": {
       "repository": "https://github.com/pmackey2/little-wonders-web.git",
-      "ref": "ec804267f741ec068218d82efa099128ac9839d1"
+      "ref": "69a4cb540e60d40b57e99f2566d22847f18c398c"
     },
     "build": {
       "profile": "static-copy",
@@ -27,7 +27,7 @@
       ]
     },
     "browserStoragePrefix": "little-wonders.",
-    "controls": "Select a job, then click or tap a wanderer. Keys 1-8 choose jobs; Space/P pauses; F toggles 3x speed; R retries; L opens levels; H opens help. Jobs can be assigned while paused.",
+    "controls": "Select a job, then click or tap a wanderer. Keys 1-8 choose jobs; Left/Right select a wanderer; Enter assigns; Space/P pauses; F toggles 3x speed; R retries; L opens levels; H opens help. Jobs can be assigned while paused.",
     "artwork": {
       "src": "assets/cover.png",
       "alt": "Green-haired wanderers build a stone bridge across a moonlit valley toward a glowing doorway."
@@ -52,6 +52,11 @@
         "version": "1.0.3",
         "sha256": "b91c4a2d044a99d7b65a42037a74790b0af875558f93db0ba5856e387243ece8",
         "url": "https://api.github.com/repos/pmackey2/little-wonders-web/releases/assets/789018059"
+      },
+      {
+        "version": "1.0.4",
+        "sha256": "dcfd9c2161b168755fbab878074360d94bc4476eab92b3e12a5fe19330349675",
+        "url": "https://api.github.com/repos/pmackey2/little-wonders-web/releases/assets/877258109"
       }
     ]
   },
