@@ -4,7 +4,7 @@
     "id": "orbital",
     "title": "ORBITAL - Journey to Earth",
     "description": "Steer around a deep-space tube, defeat incoming formations and choose four upgrade colours on the journey from Neptune to Earth. Six safe chance stages reward accurate shooting.",
-    "version": "1.0.4",
+    "version": "1.0.5",
     "category": "Arcade",
     "tags": [
       "Keyboard",
@@ -14,7 +14,7 @@
     "entry": "index.html",
     "source": {
       "repository": "https://github.com/pmackey2/orbital-web.git",
-      "ref": "927dd1fb9e5fdca33e4d367397726940faa49b95"
+      "ref": "2438aed6eac0b6bb172a34ef48dff62449e412d1"
     },
     "build": {
       "profile": "static-copy",
@@ -56,6 +56,11 @@
         "version": "1.0.4",
         "sha256": "1013e3531b822c06e4749c6e1687106acb9c961c467be4ebac02a0fdb5b908a8",
         "url": "https://api.github.com/repos/pmackey2/orbital-web/releases/assets/789925485"
+      },
+      {
+        "version": "1.0.5",
+        "sha256": "270635feee8838b1127c3f1df5b7fe192c7f61ee3e7f327912ddc1624c1ad62e",
+        "url": "https://api.github.com/repos/pmackey2/orbital-web/releases/assets/877262234"
       }
     ]
   },
