@@ -36,9 +36,11 @@ One fine-grained personal access token is needed for automatic publication:
 3. Repository permissions: Contents -> Read and write. Metadata read is automatic.
    No Actions, Administration, Pages, Workflows or private-game read permission.
 4. Choose a suitable expiry and record a rotation reminder.
-5. Add its value as the Actions repository secret CATALOGUE_PUBLISH_TOKEN in each
-   trusted game repository that will publish here. Do not put it in source files,
-   game.json, catalogue JSON, the portal, a URL or a chat message.
+5. Add its value as the Actions repository secret `GAMES_CATALOGUE_PUBLISH_TOKEN`
+   in each trusted game repository that will publish here. Existing
+   `CATALOGUE_PUBLISH_TOKEN` secrets remain a fallback while repositories migrate.
+   If both are configured, the new name takes precedence. Do not put the value
+   in source files, game.json, catalogue JSON, the portal, a URL or a chat message.
 
 This token has repository-wide write access, not path-only access. Every game
 workflow given it is trusted as a catalogue publisher and could change another
