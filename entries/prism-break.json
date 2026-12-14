@@ -4,7 +4,7 @@
     "id": "prism-break",
     "title": "Prism Break",
     "description": "An arcade-style brick breaker with 20 original rounds, silver and gold bricks, and six capsules. Tune paddle speed, acceleration, inertia and width, then save your settings.",
-    "version": "1.3.3",
+    "version": "1.3.4",
     "category": "Arcade",
     "tags": [
       "arcade",
@@ -15,7 +15,7 @@
     "entry": "index.html",
     "source": {
       "repository": "https://github.com/pmackey2/prism-break.git",
-      "ref": "579673e38c4dadc32c88075478467a0006520c7f"
+      "ref": "2f73d4e6d5d8935835296245364d8a2b56524ced"
     },
     "build": {
       "profile": "static-copy",
@@ -77,6 +77,11 @@
         "version": "1.3.3",
         "sha256": "b109965b337ba506c72937cf71e4a94fac81150463237a85c44fbbc4eccff1b5",
         "url": "https://api.github.com/repos/pmackey2/prism-break/releases/assets/815766537"
+      },
+      {
+        "version": "1.3.4",
+        "sha256": "044f0bf11f8b94b532635f725665ac587cfb22a96e8d17c468321a36f75d4ab0",
+        "url": "https://api.github.com/repos/pmackey2/prism-break/releases/assets/877264247"
       }
     ]
   },
