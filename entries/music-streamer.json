@@ -46,5 +46,10 @@
         "url": "https://api.github.com/repos/pmackey2/music-streamer/releases/assets/889448459"
       }
     ]
+  },
+  "cover": {
+    "path": "artwork/music-streamer/f0c381d4c95f672df32eb690bd1602fdc1f321d13f375f3a863c32da618dc448.png",
+    "sha256": "f0c381d4c95f672df32eb690bd1602fdc1f321d13f375f3a863c32da618dc448",
+    "alt": "Neon-lit music deck with a cyan waveform and amber playback controls."
   }
 }
