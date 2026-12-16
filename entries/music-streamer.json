@@ -1,0 +1,38 @@
+{
+  "game": {
+    "specVersion": 1,
+    "id": "music-streamer",
+    "title": "Music",
+    "description": "Search and play tracks from your private music library.",
+    "version": "0.1.0",
+    "category": "Music",
+    "tags": [
+      "Audio",
+      "Search",
+      "Single player"
+    ],
+    "entry": "index.html",
+    "source": {
+      "repository": "https://github.com/pmackey2/music-streamer.git",
+      "ref": "17fe214ee5ddbc44b0b54b3b054e3f4b019504d9"
+    },
+    "build": {
+      "profile": "static-copy",
+      "files": [
+        "index.html",
+        "player.js",
+        "search.js",
+        "style.css"
+      ]
+    },
+    "browserStoragePrefix": "music-streamer.",
+    "controls": "Search by track or artist, then select a track to play.",
+    "releases": [
+      {
+        "version": "0.1.0",
+        "sha256": "40ea6c55d944abd8b9f729a33dcb4e1cd49d2adb186974523675892880d5f049",
+        "url": "https://api.github.com/repos/pmackey2/music-streamer/releases/assets/889448459"
+      }
+    ]
+  }
+}
