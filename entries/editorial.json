@@ -1,0 +1,48 @@
+{
+  "game": {
+    "specVersion": 1,
+    "id": "editorial",
+    "title": "Editorial",
+    "description": "Match words to their meanings or catch genuine errors in short passages.",
+    "version": "0.1.0",
+    "category": "Puzzle",
+    "tags": [
+      "Keyboard",
+      "Touch",
+      "Single player",
+      "Word"
+    ],
+    "entry": "index.html",
+    "source": {
+      "repository": "https://github.com/pmackey2/editorial.git",
+      "ref": "93c689eefc4eaa52445309e1a2721c4733994c72"
+    },
+    "build": {
+      "profile": "static-copy",
+      "files": [
+        "index.html",
+        "style.css",
+        "src",
+        "assets"
+      ]
+    },
+    "browserStoragePrefix": "editorial.",
+    "controls": "Select a mode, then use touch, mouse, or Tab and Enter.",
+    "artwork": {
+      "src": "assets/cover.png",
+      "alt": "A proofreader’s pencil marks a passage on a typeset page."
+    },
+    "releases": [
+      {
+        "version": "0.1.0",
+        "sha256": "300b58523d5b651f7ec4658e2b74ea56f8935c5cffa9ada3359600bf9f2610db",
+        "url": "https://api.github.com/repos/pmackey2/editorial/releases/assets/889335244"
+      }
+    ]
+  },
+  "cover": {
+    "path": "artwork/editorial/7e17b690e9f696b9c86d569c71b52b02a46e92074f90c46ecb56654637c0e177.png",
+    "sha256": "7e17b690e9f696b9c86d569c71b52b02a46e92074f90c46ecb56654637c0e177",
+    "alt": "A proofreader’s pencil marks a passage on a typeset page."
+  }
+}
