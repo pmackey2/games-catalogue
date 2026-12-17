@@ -4,7 +4,7 @@
     "id": "music-streamer",
     "title": "Music",
     "description": "Search and filter your private music library, queue tracks, and save playlists.",
-    "version": "0.2.7",
+    "version": "0.2.8",
     "category": "Music",
     "tags": [
       "Audio",
@@ -14,7 +14,7 @@
     "entry": "index.html",
     "source": {
       "repository": "https://github.com/pmackey2/music-streamer.git",
-      "ref": "e17a5ed92e957413310507e7ada23ad5bc6e2429"
+      "ref": "595d82280d64f9f0b99390f96c0f6a86fed27ce2"
     },
     "build": {
       "profile": "static-copy",
@@ -32,6 +32,11 @@
     "browserStoragePrefix": "music-streamer.",
     "controls": "Select tracks, build and shuffle the queue, or seek with the track waveform.",
     "releases": [
+      {
+        "version": "0.2.8",
+        "sha256": "d7bb146264f85cf143ecf227dd498d28cb971d3ea595a2351fb61a1a05dc7a4a",
+        "url": "https://api.github.com/repos/pmackey2/music-streamer/releases/assets/894036430"
+      },
       {
         "version": "0.2.7",
         "sha256": "00fc1f1622d77e9ef86b66c2f676c40295f2c75aef5b0cf8aa04fad5094dacf4",
