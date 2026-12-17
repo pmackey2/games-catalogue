@@ -39,10 +39,5 @@
         "url": "https://api.github.com/repos/pmackey2/editorial/releases/assets/889335244"
       }
     ]
-  },
-  "cover": {
-    "path": "artwork/editorial/ded80bcb37eb4d3a6cde1b4b4a423881e4e66bddc0dea1061845a9fd00e05c88.jpg",
-    "sha256": "ded80bcb37eb4d3a6cde1b4b4a423881e4e66bddc0dea1061845a9fd00e05c88",
-    "alt": "A neon proofreading console with a coral-red pen circling an error."
   }
 }
