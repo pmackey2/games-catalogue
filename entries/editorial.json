@@ -39,5 +39,10 @@
         "url": "https://api.github.com/repos/pmackey2/editorial/releases/assets/889335244"
       }
     ]
+  },
+  "cover": {
+    "path": "artwork/editorial/efcd7aa97872c984619b693531a2fd95cf52d72f7d464f0215ece656d0af92a7.png",
+    "sha256": "efcd7aa97872c984619b693531a2fd95cf52d72f7d464f0215ece656d0af92a7",
+    "alt": "A cream proof marked in red, with a red pencil and an amber-lit printing press."
   }
 }
