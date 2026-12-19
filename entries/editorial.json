@@ -4,7 +4,7 @@
     "id": "editorial",
     "title": "Editorial",
     "description": "Match words to their meanings or catch genuine errors in short passages.",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "category": "Puzzle",
     "tags": [
       "Keyboard",
@@ -15,7 +15,7 @@
     "entry": "index.html",
     "source": {
       "repository": "https://github.com/pmackey2/editorial.git",
-      "ref": "93c689eefc4eaa52445309e1a2721c4733994c72"
+      "ref": "dcf6c9341e66fc8354a3de72ee84125b4f7989d0"
     },
     "build": {
       "profile": "static-copy",
@@ -30,9 +30,14 @@
     "controls": "Select a mode, then use touch, mouse, or Tab and Enter.",
     "artwork": {
       "src": "assets/cover.png",
-      "alt": "A proofreader’s pencil marks a passage on a typeset page."
+      "alt": "A cream proof marked in red, with a red pencil and an amber-lit printing press."
     },
     "releases": [
+      {
+        "version": "0.1.1",
+        "sha256": "e303d7f939abfa38f480ea25acec70e22684ee49c533784a6d57ec3c09c9c77a",
+        "url": "https://api.github.com/repos/pmackey2/editorial/releases/assets/905279715"
+      },
       {
         "version": "0.1.0",
         "sha256": "300b58523d5b651f7ec4658e2b74ea56f8935c5cffa9ada3359600bf9f2610db",
