@@ -4,7 +4,7 @@
     "id": "orbital",
     "title": "ORBITAL - Journey to Earth",
     "description": "Steer around a deep-space tube, defeat incoming formations and choose four upgrade colours on the journey from Neptune to Earth. Six safe chance stages reward accurate shooting.",
-    "version": "1.0.5",
+    "version": "1.0.6",
     "category": "Arcade",
     "tags": [
       "Keyboard",
@@ -14,7 +14,7 @@
     "entry": "index.html",
     "source": {
       "repository": "https://github.com/pmackey2/orbital-web.git",
-      "ref": "2438aed6eac0b6bb172a34ef48dff62449e412d1"
+      "ref": "2f81e6c1354cde821db0b096fc8b57fbaed549ed"
     },
     "build": {
       "profile": "static-copy",
@@ -26,7 +26,7 @@
       ]
     },
     "browserStoragePrefix": "orbital.",
-    "controls": "Keyboard required: WASD/arrows steer; tap Space fires; X launches/recalls globe; C changes steering; [ / ] turn speed; P/Escape pause; M music; Enter start/retry.",
+    "controls": "Keyboard required.",
     "artwork": {
       "src": "assets/cover.png",
       "alt": "A silver and blue starfighter fires green shots at enemy formations through a glowing cyan space tunnel toward Earth."
@@ -61,6 +61,11 @@
         "version": "1.0.5",
         "sha256": "270635feee8838b1127c3f1df5b7fe192c7f61ee3e7f327912ddc1624c1ad62e",
         "url": "https://api.github.com/repos/pmackey2/orbital-web/releases/assets/877262234"
+      },
+      {
+        "version": "1.0.6",
+        "sha256": "5a61aa54bde94805b241d64ddbd66903cb4d5dc456991c34f1308017718d6a1e",
+        "url": "https://api.github.com/repos/pmackey2/orbital-web/releases/assets/923694675"
       }
     ]
   },
